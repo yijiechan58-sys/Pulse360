@@ -1,0 +1,8 @@
+{
+  "name": "Aegis Wearables - Athlete Recovery & Coach Hub",
+  "description": "Centralized multi-wearable dashboard for athletes and coaches featuring transparent recovery indexing, consent-driven privacy controls, and data confidence diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
